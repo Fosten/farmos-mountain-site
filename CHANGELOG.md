@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Bump drupal/keycloak from 2.2 to 2.2@RC [fosten]
 - Configure phpcs to exclude=PHPCompatibility.Variables.ForbiddenThisUseContexts for openid_connect IdTokenVerificationPolicy.php error [fosten]
 - Pin simple_oauth 6.1.4 [fosten]
 - Allow symfony/runtime Composer plugin [fosten]
